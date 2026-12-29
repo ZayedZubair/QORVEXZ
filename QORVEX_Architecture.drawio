@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-29T08:45:00.000Z" agent="Mozilla/5.0 (compatible; ChatGPT)" version="24.7.17">
+  <diagram id="qorvex-architecture" name="QORVEX Architecture">
+    <mxGraphModel dx="1920" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1920" height="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="&lt;b&gt;QORVEX&lt;/b&gt;  |  End-to-End Big Data Analytics Architecture" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=28;fontColor=#102A43;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="38" y="18" width="1450" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="BS DATA SCIENCE  •  BIG DATA ANALYTICS PROJECT" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#52718A;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="22" width="430" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="topline" value="" style="rounded=0;fillColor=#1F6F8B;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="38" y="73" width="1842" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="band_L1" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EAF3F8;strokeColor=#C8D8E3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="95" width="1860" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="label_L1" value="1  DATA SOURCES" style="text;html=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1F6F8B;" vertex="1" parent="1">
+          <mxGeometry x="42" y="98" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="band_L2" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F3F7FA;strokeColor=#C8D8E3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="220" width="1860" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="label_L2" value="2  DATA INGESTION &amp; PREPARATION" style="text;html=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1F6F8B;" vertex="1" parent="1">
+          <mxGeometry x="42" y="223" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="band_L3" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EAF3F8;strokeColor=#C8D8E3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="345" width="1860" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="label_L3" value="3  BIG DATA PROCESSING" style="text;html=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1F6F8B;" vertex="1" parent="1">
+          <mxGeometry x="42" y="348" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="band_L4" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F3F7FA;strokeColor=#C8D8E3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="490" width="1860" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="label_L4" value="4  DATA STORAGE" style="text;html=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1F6F8B;" vertex="1" parent="1">
+          <mxGeometry x="42" y="493" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="band_L5" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EAF3F8;strokeColor=#C8D8E3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="615" width="1860" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="label_L5" value="5  ANALYTICS &amp; PROCESSING" style="text;html=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1F6F8B;" vertex="1" parent="1">
+          <mxGeometry x="42" y="618" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="band_L6" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F3F7FA;strokeColor=#C8D8E3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="755" width="1860" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="label_L6" value="6  VISUALIZATION &amp; REPORTING" style="text;html=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1F6F8B;" vertex="1" parent="1">
+          <mxGeometry x="42" y="758" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="band_L7" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EAF3F8;strokeColor=#C8D8E3;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="900" width="1860" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="label_L7" value="7  FINAL OUTPUTS" style="text;html=1;align=left;verticalAlign=top;spacingTop=8;spacingLeft=12;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1F6F8B;" vertex="1" parent="1">
+          <mxGeometry x="42" y="903" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="evcsv" value="&lt;b&gt;EV Charging Dataset&lt;/b&gt;&lt;br&gt;&lt;font color='#52718A'&gt;CSV&lt;/font&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="390" y="130" width="300" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="taxi" value="&lt;b&gt;Public Taxi Dataset&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="715" y="130" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="sheets" value="&lt;b&gt;Google Sheets&lt;/b&gt;&lt;br&gt;QORVEX Transactions" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F0FAF4;strokeColor=#3B8F68;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="990" y="130" width="300" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="youtube" value="&lt;b&gt;YouTube Public Channel&lt;/b&gt;&lt;br&gt;and Comments" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1315" y="130" width="350" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="python" value="&lt;b&gt;Python + Pandas&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="390" y="255" width="260" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="colab" value="&lt;b&gt;Google Colab&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="675" y="255" width="220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="files" value="&lt;b&gt;CSV and JSON Files&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="920" y="255" width="260" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="powerquery" value="&lt;b&gt;Power Query&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1205" y="255" width="230" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="hadoop" value="&lt;b&gt;Apache Hadoop HDFS&lt;/b&gt;&lt;br&gt;Distributed file system" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="390" y="385" width="290" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="spark" value="&lt;b&gt;Apache Spark / PySpark&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="700" y="385" width="280" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="stream" value="&lt;b&gt;Spark Structured Streaming&lt;/b&gt;&lt;br&gt;20 CSV micro-batches" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="385" width="330" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="mllib" value="&lt;b&gt;Spark MLlib&lt;/b&gt;&lt;br&gt;Machine Learning" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F0FAF4;strokeColor=#3B8F68;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="385" width="300" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="hdfsstore" value="&lt;b&gt;HDFS Distributed Storage&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="455" y="520" width="340" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="bigquery" value="&lt;b&gt;Google BigQuery&lt;/b&gt;&lt;br&gt;Cloud Data Warehouse" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EEF5FF;strokeColor=#4778B8;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="865" y="520" width="360" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="livesheets" value="&lt;b&gt;Google Sheets&lt;/b&gt;&lt;br&gt;Live Data Tab" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F0FAF4;strokeColor=#3B8F68;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1295" y="520" width="300" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="sql" value="&lt;b&gt;BigQuery SQL Analytics&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="390" y="645" width="280" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="regression" value="&lt;b&gt;Regression Model&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="690" y="645" width="220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="classification" value="&lt;b&gt;Classification Model&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="930" y="645" width="250" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="textblob" value="&lt;b&gt;TextBlob&lt;/b&gt;&lt;br&gt;Sentiment Analysis" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F0FAF4;strokeColor=#3B8F68;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="645" width="240" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="quality" value="&lt;b&gt;Data Quality Validation&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=12;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="510" y="700" width="300" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy" value="&lt;b&gt;Privacy: Masking + Salted SHA-256&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=12;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="840" y="700" width="420" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="powerbi" value="&lt;b&gt;Microsoft Power BI&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EEF5FF;strokeColor=#4778B8;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="390" y="790" width="250" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="evdash" value="&lt;b&gt;EV Charging Analytics&lt;/b&gt;&lt;br&gt;Dashboard" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="675" y="790" width="270" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ytdash" value="&lt;b&gt;YouTube Sentiment&lt;/b&gt;&lt;br&gt;Dashboard" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F0FAF4;strokeColor=#3B8F68;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="975" y="790" width="270" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="manualdash" value="&lt;b&gt;Manual Sentiment Comparison&lt;/b&gt;&lt;br&gt;Dashboard" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1275" y="790" width="330" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="reports" value="&lt;b&gt;Data Insights&lt;/b&gt;&lt;br&gt;and Reports" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="390" y="935" width="250" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="energy" value="&lt;b&gt;Energy Predictions&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F0FAF4;strokeColor=#3B8F68;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="675" y="935" width="250" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="streamout" value="&lt;b&gt;Streaming Analytics&lt;/b&gt;&lt;br&gt;Results" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="960" y="935" width="270" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sentimentout" value="&lt;b&gt;Sentiment Classification&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1265" y="935" width="270" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="dashout" value="&lt;b&gt;Interactive Dashboards&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#39708F;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183B56;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1560" y="935" width="270" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52718A;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#52718A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="evcsv" target="python">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52718A;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#52718A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="python" target="colab">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52718A;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#52718A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="colab" target="files">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52718A;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#52718A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="files" target="spark">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52718A;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#52718A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="spark" target="hdfs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52718A;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#52718A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="hdfs" target="hdfsstore">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52718A;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#52718A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="hdfsstore" target="mllib">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="mllib" target="energy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="predictions" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="energy" target="powerbi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="powerbi" target="evdash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="evdash" target="dashout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="Taxi data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="taxi" target="bigquery">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="BigQuery → SQL" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bigquery" target="sql">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="sql" target="reports">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="reports" target="dashout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="validation" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="evcsv" target="quality">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="quality" target="privacy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="validated, masked data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="privacy" target="regression">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="regression" target="energy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="classification" target="sentimentout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="20 micro-batches" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="stream" target="hdfsstore">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="hdfsstore" target="streamout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="streamout" target="dashout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="YouTube Data API → comments" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="youtube" target="textblob">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="Sentiment CSV" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="textblob" target="ytdash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ytdash" target="sentimentout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" value="sentiment scores" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="textblob" target="manualdash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="manualdash" target="sentimentout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" value="Live Data Tab" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="sheets" target="livesheets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" value="Published CSV web connection" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#3B8F68;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#3B8F68;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="livesheets" target="powerquery">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" value="Power BI refresh" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="powerquery" target="powerbi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#4778B8;strokeWidth=2;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=11;fontColor=#4778B8;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="powerbi" target="manualdash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="annotation1" value="PRIMARY COMPUTE PATH" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#52718A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="annotation2" value="INDEPENDENT SOURCE BRANCHES" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#3B8F68;" vertex="1" parent="1">
+          <mxGeometry x="40" y="125" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="&lt;b&gt;QORVEX – Turning Data into Intelligence&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#102A43;" vertex="1" parent="1">
+          <mxGeometry x="500" y="1030" width="920" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
